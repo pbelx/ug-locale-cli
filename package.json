@@ -1,0 +1,21 @@
+{
+  "name": "ug-locations-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for searching Uganda's administrative locations",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["uganda", "locations", "cli", "search"],
+  "author": "",
+  "license": "ISC",
+  "bin": {
+    "ug-locations-cli": "./bin/cli.js"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.2",
+    "ug-locations": "^1.2.1"
+  }
+}
